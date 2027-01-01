@@ -1,0 +1,935 @@
+1
+00:00:02,200 --> 00:00:05,250
+Everything you kill in this world drops something.
+
+2
+00:00:05,799 --> 00:00:06,823
+A blade.
+
+3
+00:00:07,223 --> 00:00:08,374
+A coin.
+
+4
+00:00:08,774 --> 00:00:09,936
+A skill.
+
+5
+00:00:10,386 --> 00:00:11,662
+If you're lucky.
+
+6
+00:00:12,300 --> 00:00:14,662
+How lucky is written on your wrist.
+
+7
+00:00:15,012 --> 00:00:16,142
+This is mine.
+
+8
+00:00:19,808 --> 00:00:20,861
+It's fine.
+
+9
+00:00:22,491 --> 00:00:23,828
+It was not fine.
+
+10
+00:00:31,891 --> 00:00:33,520
+Eleven hours earlier.
+
+11
+00:00:33,570 --> 00:00:37,140
+Dusthollow. The poorest village in the Kingdom of Varn.
+
+12
+00:00:37,160 --> 00:00:40,747
+We have dust. We have hollows. Nobody worked very hard on the name.
+
+13
+00:00:41,091 --> 00:00:42,787
+That's my goat, on my roof.
+
+14
+00:00:42,837 --> 00:00:45,674
+I don't know how she gets up there. I've stopped asking.
+
+15
+00:00:46,733 --> 00:00:50,042
+My sister Nila is eight. She has Stillbone.
+
+16
+00:00:50,192 --> 00:00:52,639
+Every night, her body forgets how to move.
+
+17
+00:00:52,659 --> 00:00:57,440
+First the toes. Then the hands. By sunrise, only her eyes are left.
+
+18
+00:00:58,083 --> 00:01:00,789
+One gold drop every morning reminds it.
+
+19
+00:01:04,224 --> 00:01:05,715
+You look terrible.
+
+20
+00:01:05,735 --> 00:01:07,297
+Good morning to you too.
+
+21
+00:01:07,317 --> 00:01:08,271
+Did you sleep?
+
+22
+00:01:08,291 --> 00:01:09,421
+Like a king.
+
+23
+00:01:09,441 --> 00:01:11,809
+Kings don't have straw in their hair.
+
+24
+00:01:12,674 --> 00:01:17,148
+Another star! Somebody draws these, you know. On every single cork.
+
+25
+00:01:17,168 --> 00:01:18,360
+Somebody's bored.
+
+26
+00:01:18,380 --> 00:01:19,655
+Somebody's nice.
+
+27
+00:01:20,691 --> 00:01:23,084
+When I'm better, you're taking me to the sea.
+
+28
+00:01:23,134 --> 00:01:24,804
+You've never seen the sea.
+
+29
+00:01:25,054 --> 00:01:26,018
+That's why.
+
+30
+00:01:28,375 --> 00:01:29,808
+That was the last drop.
+
+31
+00:01:30,158 --> 00:01:32,123
+Eat your bread. I'll be back soon.
+
+32
+00:01:33,758 --> 00:01:37,604
+Thirty silver. One month of medicine. One month of my life.
+
+33
+00:01:37,654 --> 00:01:43,017
+I fix roofs. I carry stone. I once spent two days pulling a cow out of a well.
+
+34
+00:01:43,067 --> 00:01:45,032
+The cow did not say thank you.
+
+35
+00:01:45,182 --> 00:01:47,365
+But that morning, I had all thirty.
+
+36
+00:01:48,416 --> 00:01:50,673
+And then I remembered what day it was.
+
+37
+00:01:51,023 --> 00:01:52,047
+Tax day.
+
+38
+00:01:54,016 --> 00:01:57,419
+The King's guards come once a month. Everybody looks at the ground.
+
+39
+00:01:57,439 --> 00:02:00,317
+It's the only thing here they haven't taxed.
+
+40
+00:02:01,458 --> 00:02:02,689
+Twelve silver.
+
+41
+00:02:02,709 --> 00:02:03,859
+It was six.
+
+42
+00:02:03,909 --> 00:02:05,118
+That was last month.
+
+43
+00:02:05,138 --> 00:02:06,308
+What changed?
+
+44
+00:02:06,658 --> 00:02:07,635
+The month.
+
+45
+00:02:08,466 --> 00:02:10,439
+If you can't pay, they don't arrest you.
+
+46
+00:02:10,459 --> 00:02:12,194
+That would cost them food.
+
+47
+00:02:12,444 --> 00:02:15,631
+They take your house down, and leave you standing where it was.
+
+48
+00:02:17,574 --> 00:02:19,360
+Show me that wrist, boy.
+
+49
+00:02:20,110 --> 00:02:21,480
+One percent!
+
+50
+00:02:21,730 --> 00:02:24,096
+I've stepped in things luckier than you.
+
+51
+00:02:27,224 --> 00:02:29,805
+I've thought of some very good answers since then.
+
+52
+00:02:29,955 --> 00:02:33,806
+But my sister was watching from the window. So I smiled.
+
+53
+00:02:34,875 --> 00:02:35,614
+One.
+
+54
+00:02:35,964 --> 00:02:36,784
+Two.
+
+55
+00:02:37,234 --> 00:02:38,068
+Three.
+
+56
+00:02:38,418 --> 00:02:41,526
+You'd be surprised how heavy twelve coins are.
+
+57
+00:02:43,175 --> 00:02:45,072
+Get it off! Get it off me!
+
+58
+00:02:45,222 --> 00:02:46,839
+What is that?
+
+59
+00:02:46,889 --> 00:02:48,088
+That's Discount.
+
+60
+00:02:48,338 --> 00:02:49,989
+Nobody would pay full price.
+
+61
+00:02:50,439 --> 00:02:52,565
+Next month, the goat pays too.
+
+62
+00:02:53,733 --> 00:02:56,886
+Eighteen left. The medicine costs thirty.
+
+63
+00:02:57,036 --> 00:02:59,670
+And by tomorrow night, Nila stops moving.
+
+64
+00:02:59,920 --> 00:03:01,991
+Not just her hands. Everything.
+
+65
+00:03:04,449 --> 00:03:06,276
+I wasn't always a joke.
+
+66
+00:03:06,426 --> 00:03:08,629
+I've only been one for five years.
+
+67
+00:03:10,383 --> 00:03:13,888
+When you turn twelve, you put your hand on the King's Stone.
+
+68
+00:03:13,908 --> 00:03:18,475
+It tells you how lucky you'll be. Every monster. Every hunt. For the rest of your life.
+
+69
+00:03:18,525 --> 00:03:20,077
+One number. One time.
+
+70
+00:03:20,608 --> 00:03:22,421
+Kade! Son of Brann!
+
+71
+00:03:23,371 --> 00:03:24,391
+Forty!
+
+72
+00:03:24,641 --> 00:03:26,428
+That's my boy! Forty!
+
+73
+00:03:28,066 --> 00:03:30,259
+Sera! The baker's daughter!
+
+74
+00:03:31,109 --> 00:03:32,264
+Eleven.
+
+75
+00:03:33,625 --> 00:03:35,957
+Tam! Tam, of... nobody.
+
+76
+00:03:37,607 --> 00:03:39,062
+I remember the light.
+
+77
+00:03:39,212 --> 00:03:42,789
+It was brighter than Kade's. It was brighter than anyone's.
+
+78
+00:03:44,325 --> 00:03:46,450
+And then it went somewhere.
+
+79
+00:03:48,708 --> 00:03:49,872
+One.
+
+80
+00:03:52,533 --> 00:03:53,685
+One person laughed.
+
+81
+00:03:54,135 --> 00:03:55,239
+Then ten.
+
+82
+00:03:55,689 --> 00:03:58,505
+Then everyone I had ever met.
+
+83
+00:04:01,150 --> 00:04:02,818
+One is a number, you know.
+
+84
+00:04:02,968 --> 00:04:04,412
+It's barely a number.
+
+85
+00:04:04,462 --> 00:04:06,434
+It's not zero. Eat.
+
+86
+00:04:08,575 --> 00:04:11,076
+The number never changes. Everyone knows that.
+
+87
+00:04:13,516 --> 00:04:14,338
+Thirty.
+
+88
+00:04:14,488 --> 00:04:15,911
+I have eighteen.
+
+89
+00:04:16,161 --> 00:04:17,158
+And a goat.
+
+90
+00:04:18,991 --> 00:04:20,727
+Thirty-two. With the goat.
+
+91
+00:04:21,583 --> 00:04:23,683
+She stops moving tomorrow night.
+
+92
+00:04:23,833 --> 00:04:25,793
+Then come before tomorrow night.
+
+93
+00:04:25,813 --> 00:04:28,533
+I can work! I'll sweep, I'll carry, I'll...
+
+94
+00:04:28,553 --> 00:04:30,966
+Everyone can work, boy. Not everyone can pay.
+
+95
+00:04:34,033 --> 00:04:36,976
+This was my father's. It's the only thing he left.
+
+96
+00:04:38,325 --> 00:04:41,073
+It's a rag. It's worth two coins, maybe...
+
+97
+00:04:42,623 --> 00:04:44,145
+Where did you get this?
+
+98
+00:04:44,195 --> 00:04:45,334
+I just told you.
+
+99
+00:04:45,800 --> 00:04:47,123
+Take it. Get out.
+
+100
+00:04:47,143 --> 00:04:47,645
+But...
+
+101
+00:04:47,665 --> 00:04:50,807
+Do not wear it in here. Do not wear it anywhere!
+
+102
+00:04:52,450 --> 00:04:55,987
+I had seen Mr. Pell refuse my money. Many times.
+
+103
+00:04:56,137 --> 00:04:57,946
+I had never seen him afraid.
+
+104
+00:05:00,491 --> 00:05:01,639
+Did you get it?
+
+105
+00:05:01,889 --> 00:05:03,679
+Tomorrow. They ran out.
+
+106
+00:05:04,816 --> 00:05:06,209
+You're touching the scarf.
+
+107
+00:05:06,359 --> 00:05:07,081
+What?
+
+108
+00:05:07,231 --> 00:05:09,605
+You touch the scarf when you lie.
+
+109
+00:05:11,266 --> 00:05:13,597
+I'm not scared of not moving, you know.
+
+110
+00:05:13,847 --> 00:05:14,582
+No?
+
+111
+00:05:14,932 --> 00:05:16,478
+I'm scared you'll stop too.
+
+112
+00:05:18,541 --> 00:05:20,032
+Tell me about the sea.
+
+113
+00:05:20,282 --> 00:05:21,430
+It's... big.
+
+114
+00:05:21,480 --> 00:05:22,360
+And?
+
+115
+00:05:22,510 --> 00:05:23,702
+And wet.
+
+116
+00:05:23,852 --> 00:05:25,550
+You've never seen it either.
+
+117
+00:05:26,000 --> 00:05:26,717
+No.
+
+118
+00:05:28,358 --> 00:05:31,588
+She draws it every week. Me, her, and the goat.
+
+119
+00:05:31,838 --> 00:05:34,205
+In the picture, she's always standing.
+
+120
+00:05:36,258 --> 00:05:40,057
+If you need anything, pull this. She'll scream. She's good at it.
+
+121
+00:05:40,307 --> 00:05:41,596
+Where are you going?
+
+122
+00:05:41,846 --> 00:05:43,449
+To borrow some luck.
+
+123
+00:05:45,916 --> 00:05:50,112
+There's only one place a poor man finds twelve silver in one night.
+
+124
+00:05:50,262 --> 00:05:53,374
+And everyone who goes there has better luck than me.
+
+125
+00:05:56,625 --> 00:05:57,541
+Three rules.
+
+126
+00:05:57,791 --> 00:05:58,710
+Keep your light.
+
+127
+00:05:58,960 --> 00:06:00,139
+Don't answer voices.
+
+128
+00:06:00,389 --> 00:06:02,801
+And if the trees go quiet... run.
+
+129
+00:06:03,133 --> 00:06:04,588
+What if I'm already running?
+
+130
+00:06:04,738 --> 00:06:05,779
+Run better.
+
+131
+00:06:06,916 --> 00:06:09,192
+He looked at my scarf for a long time.
+
+132
+00:06:09,242 --> 00:06:10,800
+People kept doing that.
+
+133
+00:06:12,066 --> 00:06:13,956
+You're about to do something stupid.
+
+134
+00:06:14,006 --> 00:06:15,264
+Medium stupid.
+
+135
+00:06:15,284 --> 00:06:16,558
+How medium?
+
+136
+00:06:16,908 --> 00:06:18,372
+There's a forest in it.
+
+137
+00:06:19,541 --> 00:06:22,597
+I made this one myself. It doesn't go out in the wind.
+
+138
+00:06:22,747 --> 00:06:24,528
+So bring it back, Tam.
+
+139
+00:06:24,678 --> 00:06:25,702
+The lantern?
+
+140
+00:06:26,052 --> 00:06:27,745
+The lantern. Obviously.
+
+141
+00:06:28,591 --> 00:06:29,728
+I'll be careful.
+
+142
+00:06:30,078 --> 00:06:32,631
+I had never lied to Sera before that night.
+
+143
+00:06:36,066 --> 00:06:37,774
+They call it the Unlit.
+
+144
+00:06:37,824 --> 00:06:40,598
+Because light goes in there, and changes its mind.
+
+145
+00:06:42,666 --> 00:06:46,008
+This is a gloomling. It's the weakest monster in the world.
+
+146
+00:06:46,058 --> 00:06:47,850
+It was eating its own foot.
+
+147
+00:06:48,200 --> 00:06:51,533
+Okay. You're small. I'm small. Let's be fair.
+
+148
+00:06:51,866 --> 00:06:53,153
+It was not fair.
+
+149
+00:06:57,649 --> 00:06:59,737
+Come on. Come on, come on.
+
+150
+00:07:01,187 --> 00:07:01,962
+Hello?
+
+151
+00:07:02,612 --> 00:07:03,373
+Nothing.
+
+152
+00:07:04,616 --> 00:07:07,826
+At one percent, a hundred kills should give me one drop.
+
+153
+00:07:08,076 --> 00:07:09,071
+Should.
+
+154
+00:07:09,221 --> 00:07:12,920
+Kade gets a drop every two or three. He has a shelf for them.
+
+155
+00:07:13,270 --> 00:07:17,234
+By midnight, I had killed twenty-three. And I had learned something.
+
+156
+00:07:17,284 --> 00:07:19,473
+They always blink before they jump.
+
+157
+00:07:21,108 --> 00:07:22,394
+Half, for Nila.
+
+158
+00:07:22,644 --> 00:07:23,458
+Habit.
+
+159
+00:07:26,308 --> 00:07:27,146
+Tam?
+
+160
+00:07:29,083 --> 00:07:31,695
+Tam, I can walk! Come see!
+
+161
+00:07:33,250 --> 00:07:35,712
+I knew the rule. Don't answer voices.
+
+162
+00:07:35,962 --> 00:07:38,080
+But for three seconds, I believed it.
+
+163
+00:07:38,430 --> 00:07:41,098
+They were the best three seconds of my year.
+
+164
+00:07:42,666 --> 00:07:44,010
+Come see, Tam.
+
+165
+00:07:45,858 --> 00:07:47,031
+Come closer.
+
+166
+00:07:49,483 --> 00:07:51,768
+Nila would have insulted me first.
+
+167
+00:07:56,491 --> 00:07:58,951
+And then, the trees went quiet.
+
+168
+00:08:03,183 --> 00:08:04,236
+It's fine.
+
+169
+00:08:05,866 --> 00:08:07,203
+It was not fine.
+
+170
+00:08:07,353 --> 00:08:10,781
+Rakes! No eyes. They smell light!
+
+171
+00:08:10,801 --> 00:08:13,530
+And I was carrying the only one for miles.
+
+172
+00:08:19,016 --> 00:08:20,966
+I went back for the scarf.
+
+173
+00:08:21,116 --> 00:08:22,535
+I don't recommend it.
+
+174
+00:08:24,483 --> 00:08:26,215
+That was my good one!
+
+175
+00:08:32,050 --> 00:08:33,892
+There was a hole in my shirt.
+
+176
+00:08:33,942 --> 00:08:35,711
+One. Small. Hole.
+
+177
+00:08:40,741 --> 00:08:42,501
+Nothing scares a pack like that.
+
+178
+00:08:42,751 --> 00:08:44,949
+Except whatever eats packs.
+
+179
+00:08:47,216 --> 00:08:49,329
+Help! Somebody! Please!
+
+180
+00:08:51,191 --> 00:08:53,344
+Kade. The captain's son.
+
+181
+00:08:53,394 --> 00:08:56,515
+That morning, his father took my sister's medicine.
+
+182
+00:08:57,065 --> 00:09:00,528
+And that was a Hollow Stag. I'd only heard about them in songs.
+
+183
+00:09:00,578 --> 00:09:02,158
+The songs are short.
+
+184
+00:09:03,316 --> 00:09:04,939
+The path home was clear.
+
+185
+00:09:05,189 --> 00:09:06,510
+Nobody would ever know.
+
+186
+00:09:09,066 --> 00:09:10,258
+I would, though.
+
+187
+00:09:11,508 --> 00:09:13,543
+The Stag only sees light.
+
+188
+00:09:13,693 --> 00:09:15,696
+And I was holding the only one.
+
+189
+00:09:16,641 --> 00:09:18,930
+Hey! Ugly! Over here!
+
+190
+00:09:19,280 --> 00:09:21,891
+What are you doing? Run, you idiot!
+
+191
+00:09:21,941 --> 00:09:24,883
+I am running! Just in the wrong direction!
+
+192
+00:09:30,500 --> 00:09:31,871
+Sorry, Sera.
+
+193
+00:09:41,608 --> 00:09:43,011
+You're... the one percent.
+
+194
+00:09:43,261 --> 00:09:44,324
+You're welcome.
+
+195
+00:09:45,566 --> 00:09:46,829
+Why? My father...
+
+196
+00:09:46,849 --> 00:09:48,565
+I know who your father is.
+
+197
+00:09:48,715 --> 00:09:49,597
+Then why?
+
+198
+00:09:50,047 --> 00:09:51,662
+I'm still asking myself.
+
+199
+00:09:53,712 --> 00:09:55,145
+He didn't say thank you.
+
+200
+00:09:55,295 --> 00:09:56,910
+That makes him and the cow.
+
+201
+00:10:00,150 --> 00:10:01,318
+And then I saw it.
+
+202
+00:10:01,668 --> 00:10:04,011
+The first drop of my life.
+
+203
+00:10:06,250 --> 00:10:08,042
+A sword. A gem.
+
+204
+00:10:08,192 --> 00:10:10,673
+Anything worth twelve silver. Please.
+
+205
+00:10:10,923 --> 00:10:11,791
+Please.
+
+206
+00:10:14,833 --> 00:10:15,973
+It's a notebook.
+
+207
+00:10:17,423 --> 00:10:18,952
+It's an empty notebook.
+
+208
+00:10:23,191 --> 00:10:24,222
+One percent.
+
+209
+00:10:24,572 --> 00:10:26,189
+I gave it everything I had.
+
+210
+00:10:26,439 --> 00:10:28,751
+And it gave me an empty book.
+
+211
+00:10:35,991 --> 00:10:37,221
+Law one.
+
+212
+00:10:37,471 --> 00:10:39,812
+A ninja has no name.
+
+213
+00:10:42,358 --> 00:10:44,232
+The number never changes.
+
+214
+00:10:44,382 --> 00:10:45,725
+Everyone knows that.
+
+215
+00:10:47,575 --> 00:10:48,907
+Mine just did.
+
+216
+00:10:51,750 --> 00:10:53,140
+What do they call you?
+
+217
+00:10:53,590 --> 00:10:54,507
+Tam?
+
+218
+00:10:54,757 --> 00:10:56,535
+Short. Easy to forget.
+
+219
+00:10:56,785 --> 00:10:57,914
+You're a book.
+
+220
+00:10:58,164 --> 00:11:01,957
+And you are a boy in the dark, with one shoe.
+
+221
+00:11:02,107 --> 00:11:04,241
+We all have problems.
+
+222
+00:11:05,275 --> 00:11:06,767
+Can you help my sister?
+
+223
+00:11:07,417 --> 00:11:10,280
+I can teach you one step that nobody hears.
+
+224
+00:11:10,530 --> 00:11:11,938
+What does it cost?
+
+225
+00:11:12,488 --> 00:11:13,798
+One name.
+
+226
+00:11:15,333 --> 00:11:16,792
+What does that mean?
+
+227
+00:11:17,042 --> 00:11:18,374
+It means hurry.
+
+228
+00:11:18,624 --> 00:11:20,227
+They heard you crying.
+
+229
+00:11:26,083 --> 00:11:28,353
+I thought it wanted to know my name.
+
+230
+00:11:28,603 --> 00:11:30,302
+I didn't know it meant to keep it.
+
+231
+00:11:39,841 --> 00:11:40,758
+Tam?
+
+232
+00:11:52,916 --> 00:11:55,055
+Someone just took something back.
+
+233
+00:11:56,205 --> 00:11:57,113
+Find him.
+
+234
+00:11:59,066 --> 00:12:01,662
+Next time. The book starts answering.
